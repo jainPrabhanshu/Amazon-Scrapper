@@ -1,0 +1,13 @@
+[project]
+name = "undected-chrome-driver"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "httpx>=0.28.1",
+    "ipykernel>=6.29.5",
+    "parsel>=1.10.0",
+    "selenium>=4.33.0",
+    "undetected-chromedriver>=3.5.5",
+]
